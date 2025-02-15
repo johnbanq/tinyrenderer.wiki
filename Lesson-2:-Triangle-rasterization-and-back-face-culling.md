@@ -257,7 +257,7 @@ int main(int argc, char** argv) {
 }
 ```
 
-*barycentric()* function computes coordinates of a point P in a given triangle, we already saw the details. Now let us see how works *triangle()* function. First of all, it computes a bounding box, it is described by two points: bottom left and upper right. To find these corners we iterate through the vertices of the triangle and choose min/max coordinates. I also added a clipping of the bounding box with the screen rectangle to spare the CPU time for the triangles outside of the screen. Congratulations, you know how to draw a triangle!
+*barycentric()* function computes coordinates of a point P in a given triangle, we already saw the details. Now let us see how the *triangle()* function works. First of all, it computes a bounding box, it is described by two points: bottom left and upper right. To find these corners we iterate through the vertices of the triangle and choose min/max coordinates. I also added a clipping of the bounding box with the screen rectangle to spare the CPU time for the triangles outside of the screen. Congratulations, you know how to draw a triangle!
 
 ![](https://raw.githubusercontent.com/ssloy/tinyrenderer/gh-pages/img/02-triangle/0ba3f3e659f5feff80a78840fb927a71.png)
 
